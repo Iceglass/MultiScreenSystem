@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MultiScreen System - Профессиональная система мониторинга</title>
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">◈</span>
+                <span class="logo-text">MultiScreen</span>
+            </div>
+            <div class="nav-links">
+                <a href="#features" class="nav-link">Возможности</a>
+                <a href="#stats" class="nav-link">Статистика</a>
+                <a href="#pricing" class="nav-link">Тарифы</a>
+                <a href="index.html" class="btn-primary">Панель управления</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge" data-aos="fade-down">
+                <span class="badge-dot"></span>
+                <span>Версия 2.0 уже доступна</span>
+            </div>
+            <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+                Управляйте потоками<br>
+                <span class="gradient-text">нового поколения</span>
+            </h1>
+            <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+                Мощная система мониторинга и управления мультимедийными потоками<br>
+                с поддержкой до 1000+ одновременных каналов
+            </p>
+            <div class="hero-buttons" data-aos="fade-up" data-aos-delay="300">
+                <a href="index.html" class="btn-hero-primary">
+                    <span>Начать работу</span>
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                        <path d="M7 4L13 10L7 16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </a>
+                <a href="#features" class="btn-hero-secondary">
+                    <svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor">
+                        <path d="M10 3L8.59 4.41L13.17 9H3v2h10.17l-4.58 4.59L10 17l7-7-7-7z"/>
+                    </svg>
+                    <span>Узнать больше</span>
+                </a>
+            </div>
+            <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
+                <div class="stat-item">
+                    <div class="stat-number">99.9%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">1000+</div>
+                    <div class="stat-label">Каналов</div>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <div class="stat-number">&lt;100ms</div>
+                    <div class="stat-label">Задержка</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3D Floating Dashboard Preview -->
+        <div class="hero-visual" data-aos="zoom-in" data-aos-delay="500">
+            <div class="floating-card card-1">
+                <div class="card-header">
+                    <div class="card-icon">📊</div>
+                    <div class="card-title">Мониторинг в реальном времени</div>
+                </div>
+                <div class="card-chart">
+                    <div class="chart-bar" style="height: 60%"></div>
+                    <div class="chart-bar" style="height: 85%"></div>
+                    <div class="chart-bar" style="height: 45%"></div>
+                    <div class="chart-bar" style="height: 70%"></div>
+                    <div class="chart-bar" style="height: 95%"></div>
+                </div>
+            </div>
+            <div class="floating-card card-2">
+                <div class="status-indicator">
+                    <div class="status-dot status-success"></div>
+                    <span>Все системы работают</span>
+                </div>
+                <div class="card-metrics">
+                    <div class="metric">
+                        <span class="metric-label">FPS</span>
+                        <span class="metric-value">60</span>
+                    </div>
+                    <div class="metric">
+                        <span class="metric-label">Bitrate</span>
+                        <span class="metric-value">5.2M</span>
+                    </div>
+                </div>
+            </div>
+            <div class="floating-card card-3">
+                <div class="card-notification">
+                    <div class="notification-icon">✓</div>
+                    <div class="notification-text">
+                        <div class="notification-title">Успешно запущено</div>
+                        <div class="notification-time">только что</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="section-header" data-aos="fade-up">
+            <h2 class="section-title">Мощные возможности</h2>
+            <p class="section-description">Всё что нужно для профессионального мониторинга</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 4L4 10L16 16L28 10L16 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M4 22L16 28L28 22" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M4 16L16 22L28 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Мультипотоковая обработка</h3>
+                <p class="feature-description">Одновременная обработка тысяч потоков с минимальной задержкой</p>
+                <div class="feature-tags">
+                    <span class="tag">Hardware Acceleration</span>
+                    <span class="tag">Low Latency</span>
+                </div>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 8V16L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Реальное время</h3>
+                <p class="feature-description">Мгновенное обновление метрик и статистики без задержек</p>
+                <div class="feature-tags">
+                    <span class="tag">WebSocket</span>
+                    <span class="tag">Live Updates</span>
+                </div>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect x="4" y="8" width="24" height="16" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M13 13L19 16L13 19V13Z" fill="currentColor"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Аппаратное декодирование</h3>
+                <p class="feature-description">Поддержка NVDEC, QSV, VAAPI для максимальной производительности</p>
+                <div class="feature-tags">
+                    <span class="tag">NVIDIA</span>
+                    <span class="tag">Intel</span>
+                </div>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M16 4V28M4 16H28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="16" cy="16" r="8" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Кросс-платформенность</h3>
+                <p class="feature-description">Работает на Linux, Windows, macOS без изменений</p>
+                <div class="feature-tags">
+                    <span class="tag">Linux</span>
+                    <span class="tag">Cross-platform</span>
+                </div>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <path d="M8 16L14 22L24 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Автоматический рестарт</h3>
+                <p class="feature-description">Интеллектуальное восстановление при сбоях с настраиваемыми правилами</p>
+                <div class="feature-tags">
+                    <span class="tag">Auto Recovery</span>
+                    <span class="tag">Failover</span>
+                </div>
+            </div>
+
+            <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="feature-icon">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <rect x="6" y="6" width="20" height="20" rx="2" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 12V16L19 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </div>
+                <h3 class="feature-title">Детальная аналитика</h3>
+                <p class="feature-description">Полный контроль FPS, битрейта, ошибок декодирования</p>
+                <div class="feature-tags">
+                    <span class="tag">Analytics</span>
+                    <span class="tag">Metrics</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section id="stats" class="stats-section">
+        <div class="stats-container" data-aos="fade-up">
+            <div class="stats-card">
+                <div class="stats-icon">🚀</div>
+                <div class="stats-number" data-count="10000">0</div>
+                <div class="stats-label">Потоков обработано</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-icon">⚡</div>
+                <div class="stats-number" data-count="99.99">0</div>
+                <div class="stats-label">% Надёжности</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-icon">🎯</div>
+                <div class="stats-number" data-count="50">0</div>
+                <div class="stats-label">ms Средняя задержка</div>
+            </div>
+            <div class="stats-card">
+                <div class="stats-icon">💎</div>
+                <div class="stats-number" data-count="24">0</div>
+                <div class="stats-label">/ 7 Поддержка</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-container" data-aos="zoom-in">
+            <h2 class="cta-title">Готовы начать?</h2>
+            <p class="cta-description">Присоединяйтесь к тысячам компаний, которые уже используют MultiScreen System</p>
+            <div class="cta-buttons">
+                <a href="index.html" class="btn-cta-primary">Открыть панель управления</a>
+                <a href="#features" class="btn-cta-secondary">Узнать больше</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-icon">◈</span>
+                        <span class="logo-text">MultiScreen</span>
+                    </div>
+                    <p class="footer-description">Профессиональная система мониторинга мультимедийных потоков</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Продукт</h4>
+                        <a href="#features">Возможности</a>
+                        <a href="#stats">Статистика</a>
+                        <a href="index.html">Панель</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Поддержка</h4>
+                        <a href="#">Документация</a>
+                        <a href="#">API</a>
+                        <a href="#">Помощь</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Компания</h4>
+                        <a href="#">О нас</a>
+                        <a href="#">Блог</a>
+                        <a href="#">Контакты</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MultiScreen System. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/landing.js"></script>
+</body>
+</html>
